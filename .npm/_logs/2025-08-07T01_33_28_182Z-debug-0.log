@@ -1,0 +1,45 @@
+0 verbose cli /data/data/com.termux/files/usr/bin/node /data/data/com.termux/files/usr/bin/npm
+1 info using npm@11.5.1
+2 info using node@v24.5.0
+3 silly config load:file:/data/data/com.termux/files/usr/lib/node_modules/npm/npmrc
+4 silly config load:file:/data/data/com.termux/files/home/football-admin/.npmrc
+5 silly config load:file:/data/data/com.termux/files/home/.npmrc
+6 silly config load:file:/data/data/com.termux/files/usr/etc/npmrc
+7 verbose title npm install node-appwrite
+8 verbose argv "install" "node-appwrite"
+9 verbose logfile logs-max:10 dir:/data/data/com.termux/files/home/.npm/_logs/2025-08-07T01_33_28_182Z-
+10 verbose logfile /data/data/com.termux/files/home/.npm/_logs/2025-08-07T01_33_28_182Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:1039138816 maxSize:259784704 maxEntrySize:129892352
+13 silly idealTree buildDeps
+14 silly fetch manifest node-appwrite@*
+15 silly packumentCache full:https://registry.npmjs.org/node-appwrite cache-miss
+16 http fetch GET 200 https://registry.npmjs.org/node-appwrite 1357ms (cache miss)
+17 silly packumentCache full:https://registry.npmjs.org/node-appwrite set size:undefined disposed:false
+18 silly placeDep ROOT node-appwrite@17.2.0 OK for: football-admin@1.0.0 want: *
+19 silly fetch manifest node-fetch-native-with-agent@1.7.2
+20 silly packumentCache full:https://registry.npmjs.org/node-fetch-native-with-agent cache-miss
+21 http fetch GET 200 https://registry.npmjs.org/node-fetch-native-with-agent 905ms (cache miss)
+22 silly packumentCache full:https://registry.npmjs.org/node-fetch-native-with-agent set size:undefined disposed:false
+23 silly placeDep ROOT node-fetch-native-with-agent@1.7.2 OK for: node-appwrite@17.2.0 want: 1.7.2
+24 silly reify moves {}
+25 silly audit bulk request {
+25 silly audit   'node-appwrite': [ '17.2.0' ],
+25 silly audit   'node-fetch-native-with-agent': [ '1.7.2' ]
+25 silly audit }
+26 http cache node-fetch-native-with-agent@https://registry.npmjs.org/node-fetch-native-with-agent/-/node-fetch-native-with-agent-1.7.2.tgz 1ms (cache hit)
+27 http cache node-appwrite@https://registry.npmjs.org/node-appwrite/-/node-appwrite-17.2.0.tgz 0ms (cache hit)
+28 silly tarball no local data for node-fetch-native-with-agent@https://registry.npmjs.org/node-fetch-native-with-agent/-/node-fetch-native-with-agent-1.7.2.tgz. Extracting by manifest.
+29 silly tarball no local data for node-appwrite@https://registry.npmjs.org/node-appwrite/-/node-appwrite-17.2.0.tgz. Extracting by manifest.
+30 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 438ms
+31 silly audit report {}
+32 http fetch GET 200 https://registry.npmjs.org/node-fetch-native-with-agent/-/node-fetch-native-with-agent-1.7.2.tgz 797ms (cache miss)
+33 http fetch GET 200 https://registry.npmjs.org/node-appwrite/-/node-appwrite-17.2.0.tgz 886ms (cache miss)
+34 silly ADD node_modules/node-fetch-native-with-agent
+35 silly ADD node_modules/node-appwrite
+36 verbose cwd /data/data/com.termux/files/home/football-admin
+37 verbose os Linux 4.9.270-g862f51bac900-ab7613625
+38 verbose node v24.5.0
+39 verbose npm  v11.5.1
+40 verbose exit 0
+41 info ok
