@@ -1,0 +1,250 @@
+// fixture.js
+const fixturesData = {
+  fixtures: [
+    // Group A Fixtures
+    {
+      group: "Group A",
+      round: "Round 1",
+      matches: [
+        { 
+          player1: "Babbill", 
+          player2: "Farhan", 
+          player1Id: "200001", 
+          player2Id: "200002", 
+          time: "Aug 5, 18:00 IST", 
+          status: "Completed",
+          score: "3-3",
+          winnerId: "draw"
+        },
+        { 
+          player1: "Adwaith TM", 
+          player2: "Fazil", 
+          player1Id: "200003", 
+          player2Id: "200004", 
+          time: "Aug 5, 18:30 IST", 
+          status: "Completed",
+          score: "1-4",
+          winnerId: "200004"
+        }
+      ]
+    },
+    {
+      group: "Group A",
+      round: "Round 2",
+      matches: [
+        { 
+          player1: "Fazil", 
+          player2: "Babbill", 
+          player1Id: "200004", 
+          player2Id: "200001", 
+          time: "Aug 6, 18:00 IST", 
+          status: "Upcoming" 
+        },
+        { 
+          player1: "Adwaith TM", 
+          player2: "Farhan", 
+          player1Id: "200003", 
+          player2Id: "200002", 
+          time: "Aug 6, 18:30 IST", 
+          status: "Upcoming" 
+        }
+      ]
+    },
+    // Group B Fixtures
+    {
+      group: "Group B",
+      round: "Round 1",
+      matches: [
+        { 
+          player1: "Midhlaj", 
+          player2: "Agraj", 
+          player1Id: "200005", 
+          player2Id: "200006", 
+          time: "Aug 5, 19:00 IST", 
+          status: "Completed",
+          score: "2-2",
+          winnerId: "draw"
+        },
+        { 
+          player1: "Mirsab", 
+          player2: "Athul", 
+          player1Id: "200007", 
+          player2Id: "200008", 
+          time: "Aug 5, 19:30 IST", 
+          status: "Completed",
+          score: "2-2",
+          winnerId: "draw"
+        }
+      ]
+    },
+    {
+      group: "Group B",
+      round: "Round 2",
+      matches: [
+        { 
+          player1: "Athul", 
+          player2: "Midhlaj", 
+          player1Id: "200008", 
+          player2Id: "200005", 
+          time: "Aug 6, 19:00 IST", 
+          status: "Upcoming" 
+        },
+        { 
+          player1: "Mirsab", 
+          player2: "Agraj", 
+          player1Id: "200007", 
+          player2Id: "200006", 
+          time: "Aug 6, 19:30 IST", 
+          status: "Upcoming" 
+        }
+      ]
+    },
+    // Group C Fixtures
+    {
+      group: "Group C",
+      round: "Round 1",
+      matches: [
+        { 
+          player1: "Shibin", 
+          player2: "Vishnu", 
+          player1Id: "200009", 
+          player2Id: "200010", 
+          time: "Aug 5, 20:00 IST", 
+          status: "Completed",
+          score: "1-2",
+          winnerId: "200010"
+        },
+        { 
+          player1: "Razal", 
+          player2: "Sreeraj", 
+          player1Id: "200011", 
+          player2Id: "200012", 
+          time: "Aug 5, 20:30 IST", 
+          status: "Completed",
+          score: "1-0",
+          winnerId: "200011"
+        }
+      ]
+    },
+    {
+      group: "Group C",
+      round: "Round 2",
+      matches: [
+        { 
+          player1: "Sreeraj", 
+          player2: "Shibin", 
+          player1Id: "200012", 
+          player2Id: "200009", 
+          time: "Aug 6, 20:00 IST", 
+          status: "Upcoming" 
+        },
+        { 
+          player1: "Razal", 
+          player2: "Vishnu", 
+          player1Id: "200011", 
+          player2Id: "200010", 
+          time: "Aug 6, 20:30 IST", 
+          status: "Upcoming" 
+        }
+      ]
+    },
+    // Group D Fixtures
+    {
+      group: "Group D",
+      round: "Round 1",
+      matches: [
+        { 
+          player1: "Arjun", 
+          player2: "Anshad", 
+          player1Id: "200013", 
+          player2Id: "200014", 
+          time: "Aug 5, 21:00 IST", 
+          status: "Completed",
+          score: "1-0",
+          winnerId: "200013"
+        },
+        { 
+          player1: "Riswan", 
+          player2: "Abhinav", 
+          player1Id: "200015", 
+          player2Id: "200016", 
+          time: "Aug 5, 21:30 IST", 
+          status: "Completed",
+          score: "1-1",
+          winnerId: "draw"
+        }
+      ]
+    },
+    {
+      group: "Group D",
+      round: "Round 2",
+      matches: [
+        { 
+          player1: "Abhinav", 
+          player2: "Arjun", 
+          player1Id: "200016", 
+          player2Id: "200013", 
+          time: "Aug 6, 21:00 IST", 
+          status: "Upcoming" 
+        },
+        { 
+          player1: "Riswan", 
+          player2: "Anshad", 
+          player1Id: "200015", 
+          player2Id: "200014", 
+          time: "Aug 6, 21:30 IST", 
+          status: "Upcoming" 
+        }
+      ]
+    },
+    // Group E Fixtures
+    {
+      group: "Group E",
+      round: "Round 1",
+      matches: [
+        { 
+          player1: "Shybin", 
+          player2: "Shajeeh", 
+          player1Id: "200017", 
+          player2Id: "200018", 
+          time: "Aug 5, 22:00 IST", 
+          status: "Completed",
+          score: "1-3",
+          winnerId: "200018"
+        },
+        { 
+          player1: "Sayooj", 
+          player2: "Muhsin", 
+          player1Id: "200019", 
+          player2Id: "200020", 
+          time: "Aug 5, 22:30 IST", 
+          status: "Completed",
+          score: "3-3",
+          winnerId: "draw"
+        }
+      ]
+    },
+    {
+      group: "Group E",
+      round: "Round 2",
+      matches: [
+        { 
+          player1: "Muhsin", 
+          player2: "Shybin", 
+          player1Id: "200020", 
+          player2Id: "200017", 
+          time: "Aug 6, 22:00 IST", 
+          status: "Upcoming" 
+        },
+        { 
+          player1: "Sayooj", 
+          player2: "Shajeeh", 
+          player1Id: "200019", 
+          player2Id: "200018", 
+          time: "Aug 6, 22:30 IST", 
+          status: "Upcoming" 
+        }
+      ]
+    }
+  ]
+};
